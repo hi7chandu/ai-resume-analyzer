@@ -1,0 +1,8 @@
+role,required_skills,description
+Data Analyst,Python|SQL|Excel|Pandas|Power BI|Statistics|Data Cleaning|Matplotlib,Analyze data build dashboards and reports to support business decisions
+Machine Learning Engineer,Python|Machine Learning|scikit-learn|FastAPI|Docker|MLflow|Cloud Deployment|Git,Build train and deploy machine learning models into production
+AI Engineer,Python|Deep Learning|LLM|RAG|REST APIs|LangChain|Prompt Engineering|Vector Database,Build AI applications using deep learning and large language models
+NLP Engineer,Python|NLP|Transformers|Hugging Face|spaCy|NLTK|Deep Learning|PyTorch,Build systems that understand and generate human language text
+Computer Vision Engineer,Python|OpenCV|CNN|YOLO|Deep Learning|Image Processing|PyTorch|NumPy,Build models that understand images and video
+Python Developer,Python|Flask|Django|REST APIs|SQL|Git|Docker|Linux,Develop backend applications and services using Python
+Data Scientist,Python|Statistics|Machine Learning|Pandas|scikit-learn|SQL|Feature Engineering|Matplotlib,Extract insights and build predictive models from data
